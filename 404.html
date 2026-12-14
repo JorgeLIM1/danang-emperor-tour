@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>페이지를 찾을 수 없습니다 | 다낭 황제투어</title>
+<meta name="robots" content="noindex,follow">
+<link rel="stylesheet" href="styles.css?v=2">
+</head>
+<body>
+<header>
+    <a href="index.html" class="logo">다낭 <em>황제투어</em></a>
+    <nav>
+      <a href="index.html">홈</a>
+      <a href="packages.html">황제투어 패키지</a>
+      <a href="ecogirl.html">에코걸</a>
+      <a href="golf-guide.html">다낭 골프 가이드</a>
+      <a href="nightlife-guide.html">다낭 밤문화</a>
+      <a href="reviews.html">후기</a>
+      <a href="guide.html">이용가이드</a>
+      <a href="contact.html">상담문의</a>
+    </nav>
+  </header>
+<main>
+  <div class="contact-box" style="text-align:center;padding:60px 24px">
+    <h1 style="font-size:56px;margin-bottom:8px">404</h1>
+    <h2>페이지를 찾을 수 없습니다</h2>
+    <p>요청하신 페이지가 없거나 이동되었습니다. 아래 황제투어 메뉴로 이동하세요.</p>
+    <p style="margin-top:18px">
+      <a href="index.html" style="color:var(--gold-light)">홈으로 돌아가기</a> ·
+      <a href="packages.html" style="color:var(--gold-light)">황제투어 패키지</a> ·
+      <a href="contact.html" style="color:var(--gold-light)">마상무 플래너 상담</a>
+    </p>
+  </div>
+</main>
+<footer>
+  <div class="foot">
+    <span>© 2026 다낭Vip투어 · 황제투어 진행: 마상무</span>
+    <span>
+      <a href="https://qr.kakao.com/talk/5SsC_UYoEzjwfa5_zrsySRfTflE-" target="_blank" rel="noopener" class="foot-contact">카카오톡 상담</a> ·
+      <a href="https://t.me/VILLAYOGI" target="_blank" rel="noopener" class="foot-contact">텔레그램 @VILLAYOGI</a> ·
+      <a href="index.html">홈으로</a>
+    </span>
+  </div>
+</footer>
+
+<div class="float-contact" id="floatContact">
+  <div class="float-panel" id="floatPanel">
+    <a href="https://qr.kakao.com/talk/5SsC_UYoEzjwfa5_zrsySRfTflE-" target="_blank" rel="noopener" class="float-item kakao">💬 카카오톡 상담</a>
+    <a href="https://t.me/VILLAYOGI" target="_blank" rel="noopener" class="float-item telegram">✈️ 텔레그램 @VILLAYOGI</a>
+  </div>
+  <button class="float-toggle" id="floatToggle" aria-label="연락처 팝업 열기">💬<span class="float-badge">상담</span></button>
+</div>
+<script>
+(function(){
+  var t=document.getElementById('floatToggle'),p=document.getElementById('floatPanel');
+  t.addEventListener('click',function(){p.classList.toggle('open');t.classList.toggle('active');});
+  document.addEventListener('click',function(e){if(!e.target.closest('.float-contact')){p.classList.remove('open');t.classList.remove('active');}});
+})();
+</script>
+</body>
+</html>
