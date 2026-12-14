@@ -60,3 +60,9 @@ footer{border-top:1px solid var(--line);margin-top:40px}
 .contact-box p{color:var(--muted)}
 .contact-box strong{color:var(--text)}
 @media(max-width:640px){.hero{padding-top:60px}}
+
+.contact-channels{display:flex;gap:12px;flex-wrap:wrap;margin-top:16px}
+.channel-btn{display:inline-block;padding:12px 22px;border-radius:8px;font-weight:700;font-size:15px;text-decoration:none;transition:filter .2s}
+.channel-btn:hover{filter:brightness(1.12)}
+.channel-btn.kakao{background:#FEE500;color:#191600}
+.channel-btn.telegram{background:#2AABEE;color:#fff}
