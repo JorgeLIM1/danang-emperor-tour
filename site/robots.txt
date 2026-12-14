@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://danangviptour.shop/sitemap.xml
